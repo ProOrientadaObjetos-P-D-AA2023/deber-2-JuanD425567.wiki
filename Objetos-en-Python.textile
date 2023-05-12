@@ -11,3 +11,8 @@ class Nombre
    print("El nombre es" + self.nombre)
 ----------------------------------------------------
 "def" es una palabra clave que se utiliza para definir una función.
+
+
+Bibliografia
+https://uniwebsidad.com/libros/python/capitulo-5/programacion-orientada-a-objetos
+https://aprendepython.es/core/modularity/oop/
