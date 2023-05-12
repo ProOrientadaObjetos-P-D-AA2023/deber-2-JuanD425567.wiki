@@ -1,9 +1,9 @@
-Para crear una clase en Python debemos de considerar la palabra reservada "pass"
+# Para crear una clase en Python debemos de considerar la palabra reservada "pass"
 de ahí en fuera comparte varias similitudes con Java, para crear la clase se haría así
 -----------------------------------
-class Teléfono:
+ class Teléfono:
 
-pass
+ pass
 -----------------------------------
 "Teléfono" es el nombre de la case, ahora para añadir un método se debe de usar la palabra "def"
 la cual sirve para poder definir una función y seguido de la palabra va el nombre de dicha función
