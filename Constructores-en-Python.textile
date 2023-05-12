@@ -29,3 +29,6 @@ edad = 18
 por lo que al llamar a "self.nombre" obtendríamos de resultado
 "Juan".
 
+Bibliografia
+https://lenguajes.com.mx/constructores-en-python-python/
+https://steemit.com/spanish/@jza/como-crear-un-constructor-en-python
