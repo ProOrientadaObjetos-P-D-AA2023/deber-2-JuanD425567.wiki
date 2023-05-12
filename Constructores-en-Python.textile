@@ -1,0 +1,31 @@
+Los constructores en Python no son tan diferentes a Java
+ambos cumplen exactamente la misma funcion dentro del codigo
+la que es dar paso a inicializar variables y se parece mucho
+a la inicialización de clases en Python lo que seria así:
+
+------------------------------------------------------------
+class MiClase:
+    def __init__(self, parametro1, parametro2):
+        self.atributo1 = parametro1
+        self.atributo2 = parametro2   
+------------------------------------------------------------
+
+Ahora una vez creado el constructor debemos volver a la teoría
+la cual es que sirve para inicializar variables por ejemplo
+tener una clase persona
+----------------------------------------------------------------
+class Persona:
+    def __init__(self, nombre, edad):
+        self.nombre = nombre
+        self.edad = edad
+----------------------------------------------------------------
+Aquí vemos como "self.nombre" obtiene el valor nombre, suponiendo
+que ya hemos asignado valores previos 
+por ejemplo
+-------------------------------------------------------------
+nombre = "Juan"
+edad = 18
+-------------------------------------------------------------
+por lo que al llamar a "self.nombre" obtendríamos de resultado
+"Juan".
+
