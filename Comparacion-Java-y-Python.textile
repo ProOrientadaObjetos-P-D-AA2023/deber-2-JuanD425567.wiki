@@ -1,0 +1,17 @@
+**Clases**: En Java, la definición de una clase incluye información sobre los atributos 
+y métodos que tiene esa clase. En Python, la definición de una clase es más simple, 
+ya que no es necesario especificar los atributos y métodos en la definición de la 
+clase. Los atributos y métodos se pueden agregar y eliminar dinámicamente en tiempo 
+de ejecución, lo que da más flexibilidad al lenguaje.
+------------------------------------------------------------------------------------------------
+**Métodos**: En Java, los métodos deben definirse explícitamente con un tipo de retorno 
+y una lista de parámetros. En Python, los métodos no tienen que definirse con un tipo de 
+retorno, y los parámetros son opcionales. Además, en Python se pueden definir funciones 
+fuera de las clases (aunque se les llama métodos cuando están dentro de una clase) y se 
+pueden utilizar como si fueran métodos de la clase.
+------------------------------------------------------------------------------------------------
+**Constructores**: En Java, un constructor se define explícitamente con la palabra clave public 
+y el nombre de la clase, y se utiliza para inicializar los atributos de un objeto cuando se 
+crea una instancia de la clase. En Python, el constructor se llama __init__ y se define como 
+un método dentro de la clase. El constructor se llama automáticamente cuando se crea una instancia 
+de la clase y se utiliza para inicializar los atributos del objeto.
